@@ -18,7 +18,7 @@ Aqui no GitHub compartilho projetos, experimentos e soluções que desenvolvo en
     />
   </a>
 
-  <a href="SEU_PORTFOLIO">
+  <a href="https://usamy175.github.io/julio-guilherme-portfolio/">
     <img 
       alt="Portfólio"
       title="Portfólio"
