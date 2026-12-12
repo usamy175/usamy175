@@ -8,7 +8,7 @@ Sou bolsista de iniciação científica no **INPE/CNPq**, onde uso métodos comp
 
 ## Projetos em destaque
 
-- **[AI Aquarium](https://usamy175.github.io/julio-guilherme-portfolio/)** · Criei uma simulação em que dez moradores autônomos tomam decisões em um mundo persistente. Usei Python e FastAPI na simulação e React, TypeScript e Phaser na interface.
+- **[AI Aquarium](https://github.com/usamy175/ai-aquarium)** · Criei uma simulação em que dez moradores autônomos tomam decisões em um mundo persistente. Usei Python e FastAPI na simulação e React, TypeScript e Phaser na interface.
 - **[Automação com Playwright](https://github.com/usamy175/playwright-scheduled-automation)** · Automatizei o login e a execução de uma tarefa agendada em uma aplicação local. A automação registra cada etapa e captura a tela quando ocorre uma falha.
 - **[Loja virtual full stack](https://github.com/usamy175/loja-virtual-fullstack-template)** · Desenvolvi uma loja com catálogo, carrinho, checkout e painel administrativo. A API usa Node.js e Express e permite trabalhar com SQLite ou MySQL.
 
