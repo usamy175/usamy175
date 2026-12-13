@@ -1,6 +1,6 @@
 # Julio Guilherme Dias da Cruz
 
-Curso **Análise e Desenvolvimento de Sistemas na Fatec Taubaté** (6º semestre, conclusão prevista para julho de 2027) e busco **estágio em desenvolvimento de software**, com foco em Python, FastAPI, automação e inteligência artificial. Também aceito projetos freelance.
+Curso **Análise e Desenvolvimento de Sistemas na Fatec Taubaté** (6º semestre, conclusão prevista para julho de 2027). Busco **estágio, vagas de desenvolvedor júnior e projetos freelance**, com foco em Python, FastAPI, automação e inteligência artificial.
 
 Sou bolsista de iniciação científica no **INPE/CNPq**, onde uso métodos computacionais para pesquisar como otimizar absorvedores eletromagnéticos de múltiplas camadas, e cofundador da **Kyndro**, agência de desenvolvimento web.
 
